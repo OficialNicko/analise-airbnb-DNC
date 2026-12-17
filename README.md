@@ -35,3 +35,11 @@ Preço anunciado não é necessariamente preço efetivamente pago, receita ou lu
 
 Código e documentação reescritos para portfólio a partir de aprendizado em análise de dados. Nenhum material didático do curso foi copiado. Rascunho: falta validar a fonte/licença e executar a análise com os dados autorizados antes de publicar resultados.
 
+
+## Prévia do dashboard
+
+![Prévia do dashboard — dados fictícios](dashboard_preview.svg)
+
+[Abrir dashboard demonstrativo](dashboard_preview.html). Os valores mostrados são ilustrativos; os resultados reais dependem da validação dos dados e da fonte.
+
+
